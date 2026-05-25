@@ -40,8 +40,8 @@ Example: mv hello.py newname.py
 ### 9. git init - Initialize Repository         
 Creates a new Git repository in current folder. (Start tracking)
 
-### 10. git status - Check Status
-Shows tracked, untracked and modified files.
+### 10. git status - Check Status of files
+Shows tracked, untracked and modified files. 
 
 ### 11. git add - Stage Changes
 Stages a file to be committed.
