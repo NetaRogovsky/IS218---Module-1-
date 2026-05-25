@@ -51,7 +51,7 @@ Example: git add hello.py
 Saves a snapshot of staged changes.
 Example: git commit -m "your message here"
 
-### 13. git push - Push to GitHub
+### 13. git push - Push to GitHub        
 Uploads local commits to GitHub.
 
 ### 14. git log - View History
