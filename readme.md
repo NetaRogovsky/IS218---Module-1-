@@ -29,7 +29,7 @@ Example: rm hello.py
 
 ### 7. cp - Copy
 Copies a file to a new location.
-Example: cp hello.py hello_copy.py
+Example: cp hello.py hello__copy.py
 
 ### 8. mv - Move or Rename
 Moves or renames a file or folder.
