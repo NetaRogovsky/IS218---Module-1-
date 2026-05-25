@@ -32,7 +32,7 @@ Copies a file to a new location.
 Example: cp hello.py hello__copy.py
 
 ### 8. mv - Move or Rename
-Moves or renames a file or folder.
+Moves or renames a file or folder. (Two different uses)
 Example: mv hello.py newname.py
 
 ## Git Commands
