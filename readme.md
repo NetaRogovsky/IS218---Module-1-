@@ -9,6 +9,7 @@ Output: /Users/netarogovsky/Documents/IS218
 
 ### 2. ls - List 
 Lists all files and folders in the current directory. ("What is in here")
+Example: ls -l (shows detailed list)
 
 ### 3. cd - Change Directory
 Moves you into a folder. ("Take me there")
