@@ -57,7 +57,6 @@ Uploads local commits to GitHub.
 ### 14. git log - View History         
 Displays all previous commits.
 
-### 15. git branch - Create a Branch (branch of code)     
-Creates a new branch to work on.
-Example: git branch feature-branch:wq
-
+### 15. git branch - Create a Branch     
+Creates a new branch to work on.       
+Example: git branch feature-branch
