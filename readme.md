@@ -16,7 +16,7 @@ Moves you into a folder. ("Take me there")
 Example: cd Desktop
 
 ### 4. mkdir - Make Directory
-Creates a new directory. (folder)
+Creates a new directory. (a folder)
 Example: mkdir IS218 
 
 ### 5 touch - Create a File
