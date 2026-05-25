@@ -19,7 +19,7 @@ Example: cd Desktop
 Creates a new directory. (a folder)
 Example: mkdir IS218 
 
-### 5 touch - Create a File
+### 5 touch - Create a File (within a directory)
 Creates a new empty file.
 Example: touch hello.py
 
@@ -59,4 +59,5 @@ Displays all previous commits.
 
 ### 15. git branch - Create a Branch
 Creates a new branch to work on.
-Example: git branch feature-branch
+Example: git branch feature-branch:wq
+
