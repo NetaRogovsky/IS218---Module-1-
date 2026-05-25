@@ -24,7 +24,7 @@ Creates a new empty file.
 Example: touch hello.py
 
 ### 6. rm - Remove
-Permanently deletes a file. No trash, no undo!
+Permanently deletes a file. No trash, no undo option
 Example: rm hello.py
 
 ### 7. cp - Copy
