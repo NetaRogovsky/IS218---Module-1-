@@ -47,7 +47,7 @@ Shows tracked, untracked and modified files.
 Stages a file to be committed.
 Example: git add hello.py
 
-### 12. git commit - Save Snapshot
+### 12. git commit - Save Snapshot (state of the code)
 Saves a snapshot of staged changes.
 Example: git commit -m "your message here"
 
