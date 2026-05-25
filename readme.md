@@ -37,7 +37,7 @@ Example: mv hello.py newname.py
 
 ## Git Commands
 
-### 9. git init - Initialize Repository
+### 9. git init - Initialize Repository         
 Creates a new Git repository in current folder. (Start tracking)
 
 ### 10. git status - Check Status
